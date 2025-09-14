@@ -411,53 +411,82 @@ footer .social a:hover {
   box-shadow: 0 6px 14px rgba(54, 38, 26, 0.4);
 }
 
-/* ======== МОБІЛЬНА ВЕРСІЯ ======== */
+/* 📱 Мобильная версия */
 @media (max-width: 768px) {
-  /* Header */
+
+  header, footer {
+    width: 100%;
+    max-width: none;
+    border-radius: 0; /* на мобилке лучше без скруглений */
+  }
+
   .header-container {
     flex-direction: column;
-    text-align: center;
+    align-items: center;
     gap: 10px;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .title {
+    font-size: 24px;
+    padding: 0;
   }
 
   header nav ul {
     flex-direction: column;
     gap: 10px;
+    padding: 0;
   }
 
-  /* Slider */
+  /* слайдер */
   .slider {
-    height: 150px;
-    font-size: 20px;
+    height: auto;
+    min-height: 180px;
   }
 
-  /* About */
-  .about-container {
-    flex-direction: column;
+  .slide {
+    padding: 20px;
+    font-size: 20px;
     text-align: center;
+    word-wrap: break-word;
+    white-space: normal;
+  }
+
+  /* about */
+  .about {
+    flex-direction: column;
+    height: auto;
     padding: 20px;
   }
 
   .about-text {
+    max-width: 100%;
     padding: 10px;
     font-size: 18px;
   }
 
-  /* Menu – сітка змінюється */
-  .grid {
-    grid-template-columns: 1fr; /* замість 3 в ряд — 1 */
-    gap: 15px;
-  }
-
-  .menu h2 {
-    font-size: 24px;
+  .about-title h2 {
+    padding: 0;
     text-align: center;
   }
 
-  /* Contacts */
+  /* меню */
+  .menu {
+    height: auto;
+    padding: 20px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr; /* одна колонка */
+    gap: 15px;
+  }
+
+  /* контакты */
   .contacts {
     height: auto;
-    padding: 15px;
+    padding: 20px;
+    text-align: center;
   }
 
   .contacts-label {
@@ -468,13 +497,22 @@ footer .social a:hover {
     font-size: 16px;
   }
 
-  /* Footer */
-  footer {
-    padding: 20px 10px;
+  .order-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  footer p {
+    font-size: 14px;
   }
 
   footer .social {
     flex-direction: column;
     gap: 10px;
+  }
+
+  footer .social a {
+    width: 100%;
+    text-align: center;
   }
 }
